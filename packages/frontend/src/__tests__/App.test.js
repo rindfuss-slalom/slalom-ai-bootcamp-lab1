@@ -37,7 +37,7 @@ const server = setupServer(
         created_at: new Date().toISOString(),
       })
     );
-  })
+  }),
 );
 
 // Setup and teardown for the mock server
